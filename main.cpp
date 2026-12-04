@@ -39,7 +39,7 @@ string eliminate(string code) {
 
 int main() {
 
-    int canvas[255] = {0};
+    int canvas[256] = {0};
     int currentIndex = 0;
     char lastInput;
 
@@ -136,7 +136,7 @@ int main() {
     cout << endl;
 
     cout << "| ";
-    for (int i = 0; i < 255; i++) {
+    for (int i = 0; i < 256; i++) {
         cout << canvas[i] << " | ";
     }
 
